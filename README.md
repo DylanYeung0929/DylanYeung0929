@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./media/mask.webp" />
-  <img width="100%" src="./media/particles.webp" alt="Haocheng Yang · Robotics Engineering — fly brain, Sanxingdui mask and a Panda arm lifting a red ball" />
+  <img width="100%" src="https://raw.githubusercontent.com/DylanYeung0929/DylanYeung0929/1bb55852dad56f8d22ae6cc9a3a3d748fd7eb8c7/media/particles.webp" alt="Haocheng Yang · Robotics Engineering — fly brain, Sanxingdui mask, robotic grasp, camera, aperture and DY monogram" />
 </picture>
 
 **杨昊诚 · 北京理工大学机器人工程**<br>
@@ -334,9 +334,9 @@ Clarified licensing for original README text in both projects and preserved thir
 <details>
 <summary>横幅动画与素材署名 / Banner animation & credits</summary>
 
-取材自个人短片《句点之后》。果蝇神经结构的光效和机械臂夹起红球的动作均为动画演绎，面具使用三维重建项目的参考点云。
+横幅把我的个人短片《句点之后》和[作品集](https://haocheng-homepage-v2.pages.dev/)串在一起。果蝇神经网络聚成三星堆面具，面具转为机械臂。夹爪提起的红球落入相机镜头，镜头转成我早期摄影水印里的光圈，最后收成 DY 标志。面具来自三维重建项目的参考点云。神经光效和夹爪提球是动画演绎。
 
-The banner revisits three scenes from my short film 《句点之后》. The light moving through the fly brain is illustrative. I used the mask’s reference point cloud and animated the gripper closing and lifting the ball beyond the film’s original approach shot.
+This loop connects my short film 《句点之后》 with my [portfolio](https://haocheng-homepage-v2.pages.dev/). A fly brain takes the shape of a Sanxingdui mask, then a robot arm. The red ball becomes a reflection in the camera lens. The lens turns into the aperture from my early photography watermark, then my DY monogram. I used the mask’s reference point cloud and animated the neural lighting and the grasp.
 
 - **FlyWire** · FlyWire Consortium, [Dorkenwald et al.](https://doi.org/10.1038/s41586-024-07558-y) and [Schlegel et al.](https://doi.org/10.1038/s41586-024-07686-5), FAFB v783 via [Codex](https://codex.flywire.ai/) and [FlyWire Skeletons](https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_783). Selected points and neurites were rotated, recolored and animated. [Attribution guidelines](https://join.flywire.ai/guidelines) · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
 - **Franka Panda** · Model from [franka_ros](https://github.com/frankaemika/franka_ros) via [MoveIt Resources](https://github.com/moveit/moveit_resources/tree/ros2/panda_description). The meshes were sampled as particles and posed with inverse kinematics. [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0).
