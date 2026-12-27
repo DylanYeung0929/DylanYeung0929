@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./media/mask.webp" />
-  <img width="100%" src="https://raw.githubusercontent.com/DylanYeung0929/DylanYeung0929/1bb55852dad56f8d22ae6cc9a3a3d748fd7eb8c7/media/particles.webp" alt="Haocheng Yang · Robotics Engineering — fly brain, Sanxingdui mask, robotic grasp, camera, aperture and DY monogram" />
+  <img width="100%" src="https://raw.githubusercontent.com/DylanYeung0929/DylanYeung0929/22d3c2eb24702a961f9bc46b518d8d24e9672b56/media/particles.webp" alt="Haocheng Yang · Robotics Engineering — a walking quadruped, a volleyball robot and eight more particle scenes" />
 </picture>
 
 **杨昊诚 · 北京理工大学机器人工程**<br>
@@ -334,10 +334,14 @@ Clarified licensing for original README text in both projects and preserved thir
 <details>
 <summary>横幅动画与素材署名 / Banner animation & credits</summary>
 
-横幅把我的个人短片《句点之后》和[作品集](https://haocheng-homepage-v2.pages.dev/)串在一起。果蝇神经网络聚成三星堆面具，面具转为机械臂。夹爪提起的红球落入相机镜头，镜头转成我早期摄影水印里的光圈，最后收成 DY 标志。面具来自三维重建项目的参考点云。神经光效和夹爪提球是动画演绎。
+横幅取材于我的[作品集](https://haocheng-homepage-v2.pages.dev/)和短片《句点之后》。开场的四足机器人参考了北京理工大学四足机器人战队的整机渲染图，「沙排之王」排球车参考了北理工追梦战队的实车照片。我在两支队伍里都做视觉感知。横幅中两台机器人的结构经过简化，迈步、击球和机械臂抓球都是为动画设计的动作。
 
-This loop connects my short film 《句点之后》 with my [portfolio](https://haocheng-homepage-v2.pages.dev/). A fly brain takes the shape of a Sanxingdui mask, then a robot arm. The red ball becomes a reflection in the camera lens. The lens turns into the aperture from my early photography watermark, then my DY monogram. I used the mask’s reference point cloud and animated the neural lighting and the grasp.
+This loop draws on my [portfolio](https://haocheng-homepage-v2.pages.dev/) and short film 《句点之后》. I worked on visual perception for two RoboCon teams at BIT. The opening scenes use simplified models based on the quadruped team’s renders and Team DreamChaser’s photos of its volleyball robot. The walking, volleyball return and grasping motions were choreographed for the animation.
 
+- **宝瓶育儿鱼缸 / AquariusTech** · 我在实习期间参与了这款智能鱼缸的水质传感设计。小鱼和气泡是为横幅添加的动画。I worked on water sensing for the team’s smart aquarium. The fish and bubbles were added for the animation.
+- **EtherCAT** · 根据我设计的从站控制板三维视图绘制。The PCB scene uses a design view of my EtherCAT slave controller.
+- **摄影与标志 / Photography & lettering** · 光圈来自我早期的摄影水印，随后重组成 DY 标志。The aperture from my early photography watermark turns into my DY monogram.
+- **三星堆面具 / Sanxingdui mask** · 来自三维重建项目的参考点云。The mask uses the reference point cloud from the reconstruction project.
 - **FlyWire** · FlyWire Consortium, [Dorkenwald et al.](https://doi.org/10.1038/s41586-024-07558-y) and [Schlegel et al.](https://doi.org/10.1038/s41586-024-07686-5), FAFB v783 via [Codex](https://codex.flywire.ai/) and [FlyWire Skeletons](https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_783). Selected points and neurites were rotated, recolored and animated. [Attribution guidelines](https://join.flywire.ai/guidelines) · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
 - **Franka Panda** · Model from [franka_ros](https://github.com/frankaemika/franka_ros) via [MoveIt Resources](https://github.com/moveit/moveit_resources/tree/ros2/panda_description). The meshes were sampled as particles and posed with inverse kinematics. [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0).
 
