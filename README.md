@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./profile-static.svg" />
-  <img width="100%" src="./profile.svg" alt="Haocheng Yang · Robotics Engineering · Perception, Learning, Control" />
+  <img width="100%" src="./profile.svg?v=02fd37c" alt="Haocheng Yang · Robotics Engineering · Perception, Learning, Control" />
 </picture>
 
 **杨昊诚 · 北京理工大学机器人工程**<br>
