@@ -1,7 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
-
-<g fill="none" stroke="#259eaa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-<path opacity=".55" d="M6 14L24 6M6 14L24 24M6 14L24 42M6 34L24 6M6 34L24 24M6 34L24 42M24 6L42 24M24 24L42 24M24 42L42 24"/>
-<path class="flow" d="M6 34L24 6L42 24" stroke="#ef9648"/>
-<circle cx="6" cy="14" r="3" fill="#259eaa"/><circle cx="6" cy="34" r="3" fill="#259eaa"/><circle cx="24" cy="6" r="3" fill="#259eaa"/><circle cx="24" cy="24" r="3" fill="#259eaa"/><circle cx="24" cy="42" r="3" fill="#259eaa"/><circle cx="42" cy="24" r="3" fill="#259eaa"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 60" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<linearGradient id="metal" x1="0" x2=".4" y1="0" y2="1"><stop offset="0" stop-color="#eff9f7"/><stop offset="0.5" stop-color="#bde4e8"/><stop offset="1" stop-color="#76adb9"/></linearGradient>
+<linearGradient id="glass" x1="0" x2=".4" y1="0" y2="1"><stop offset="0" stop-color="#326072"/><stop offset="0.5" stop-color="#112e41"/><stop offset="1" stop-color="#0b202e"/></linearGradient>
+</defs>
+<path d="M9 18 37 8 69 17M9 42 37 52 69 43M9 18 37 52 69 17M9 42 37 8 69 43M9 18 37 30 9 42M69 17 37 30 69 43" stroke="#7297a5" stroke-width="1.85" fill="none"/>
+<path d="M9 42 37 8 69 17 37 52 9 42" stroke="#366679" stroke-width="2.8" fill="none"/>
+<path d="M9 42 37 8 69 17 37 52 9 42" stroke="#e54038" stroke-width="3" fill="none" pathLength="100" stroke-dasharray="26 74" stroke-dashoffset="26"/>
+<circle cx="9" cy="18" r="5.6" fill="url(#glass)" stroke="#366679" stroke-width="1.6"/>
+<circle cx="9" cy="18" r="3.25" fill="url(#metal)"/>
+<circle cx="9" cy="42" r="5.6" fill="url(#glass)" stroke="#366679" stroke-width="1.6"/>
+<circle cx="9" cy="42" r="3.25" fill="url(#metal)"/>
+<circle cx="37" cy="8" r="5.6" fill="url(#glass)" stroke="#366679" stroke-width="1.6"/>
+<circle cx="37" cy="8" r="3.25" fill="url(#metal)"/>
+<circle cx="37" cy="30" r="5.6" fill="url(#glass)" stroke="#366679" stroke-width="1.6"/>
+<circle cx="37" cy="30" r="3.25" fill="url(#metal)"/>
+<circle cx="37" cy="52" r="5.6" fill="url(#glass)" stroke="#366679" stroke-width="1.6"/>
+<circle cx="37" cy="52" r="3.25" fill="url(#metal)"/>
+<circle cx="69" cy="17" r="5.6" fill="url(#glass)" stroke="#366679" stroke-width="1.6"/>
+<circle cx="69" cy="17" r="3.25" fill="url(#metal)"/>
+<circle cx="69" cy="43" r="5.6" fill="url(#glass)" stroke="#366679" stroke-width="1.6"/>
+<circle cx="69" cy="43" r="3.25" fill="url(#metal)"/>
+<g transform="translate(9 42)">
+<circle cx="0" cy="0" r="5.2" fill="#e54038" stroke="#eff9f7" stroke-width="1.35"/>
+<circle cx="-1.4" cy="-1.66" r="1.25" fill="#ffa496"/>
+</g>
+</svg>

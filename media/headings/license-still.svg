@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 60" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<linearGradient id="metal" x1="0" x2=".4" y1="0" y2="1"><stop offset="0" stop-color="#eff9f7"/><stop offset="0.5" stop-color="#bde4e8"/><stop offset="1" stop-color="#76adb9"/></linearGradient>
+<linearGradient id="glass" x1="0" x2=".4" y1="0" y2="1"><stop offset="0" stop-color="#326072"/><stop offset="0.5" stop-color="#112e41"/><stop offset="1" stop-color="#0b202e"/></linearGradient>
+<linearGradient id="side" x2="1" y2="0"><stop offset="0" stop-color="#4d879b"/><stop offset="1" stop-color="#193b52"/></linearGradient>
+</defs>
+<path d="M18 5H48L60 17V53H18Z" stroke="#366679" stroke-width="2.3" fill="url(#metal)"/>
+<path d="M48 5V17H60" stroke="#366679" stroke-width="2.1" fill="#eff9f7"/>
+<path d="M26 17H38M26 25H49M26 32H42" stroke="#366679" stroke-width="2.45" fill="none"/>
+<path d="M25 45q7-15 6-4t6 0q1-3 4 1" stroke="#7297a5" stroke-width="2.2" fill="none"/>
+<path d="M51 41 47 56 55 52 61 57 63 42Z" stroke="#366679" stroke-width="1.8" fill="url(#side)"/>
+<circle cx="56" cy="38" r="11" fill="url(#glass)" stroke="#366679" stroke-width="1.9"/>
+<circle cx="56" cy="38" r="8" fill="none" stroke="#55a7b6" stroke-width="1.25"/>
+<path d="M51 38l4 4 7-9" stroke="#eff9f7" stroke-width="3.3" fill="none"/>
+<g>
+<circle cx="56" cy="27" r="3.4" fill="#e54038" stroke="#eff9f7" stroke-width="1"/>
+</g>
+</svg>

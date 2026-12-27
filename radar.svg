@@ -1,7 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
-<style>@media (prefers-reduced-motion:no-preference){ .arm{transform-origin:24px 24px;animation:spin 6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}}</style>
-<g fill="none" stroke="#259eaa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-<circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="11" opacity=".55"/>
-<g class="arm"><path d="M24 24V4A20 20 0 0 1 41.32 14Z" fill="#29bdaf" opacity=".25" stroke="none"/><path d="M24 24L41.32 14"/></g>
-<circle cx="34" cy="18" r="3" fill="#ef9648" stroke="none"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 60" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<linearGradient id="glass" x1="0" x2=".4" y1="0" y2="1"><stop offset="0" stop-color="#326072"/><stop offset="0.5" stop-color="#112e41"/><stop offset="1" stop-color="#0b202e"/></linearGradient>
+<linearGradient id="side" x2="1" y2="0"><stop offset="0" stop-color="#4d879b"/><stop offset="1" stop-color="#193b52"/></linearGradient>
+</defs>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+.sweep{animation:sweep 3.6s linear infinite}
+.echo{transform-origin:56px 19px;animation:echo 3.6s ease-out infinite}
+@keyframes sweep{from{transform:rotate(-37deg)}to{transform:rotate(323deg)}}
+@keyframes echo{0%{transform:scale(.65);opacity:1}38%,100%{transform:scale(1.85);opacity:0}}
+}
+</style>
+<ellipse cx="40" cy="54" rx="28" ry="3" fill="#536f7c" opacity="0.22"/>
+<path d="M6 27v5a34 21 0 0 0 68 0v-5" stroke="#102e3e" stroke-width="2.2" fill="url(#side)"/>
+<ellipse cx="40" cy="27" rx="34" ry="21" fill="url(#glass)" stroke="#366679" stroke-width="2.5"/>
+<path d="M12 42q10 9 27 9" stroke="#55a7b6" stroke-width="1.6" fill="none"/>
+<g transform="translate(40 27) scale(1 .619)">
+<circle cx="0" cy="0" r="31" fill="none" stroke="#bde4e8" stroke-width="1.4"/>
+<circle cx="0" cy="0" r="21" fill="none" stroke="#55a7b6" stroke-width="1.35"/>
+<circle cx="0" cy="0" r="11" fill="none" stroke="#55a7b6" stroke-width="1.35"/>
+<path d="M-29 0H29M0 -29V29" stroke="#85b2bc" stroke-width="1.1" fill="none"/>
+<path d="M30 0L26 0" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M28.98 7.76L27.05 7.25" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M25.98 15L24.25 14" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M21.21 21.21L18.38 18.38" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M15 25.98L14 24.25" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M7.76 28.98L7.25 27.05" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M0 30L0 26" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M-7.76 28.98L-7.25 27.05" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M-15 25.98L-14 24.25" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M-21.21 21.21L-18.38 18.38" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M-25.98 15L-24.25 14" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M-28.98 7.76L-27.05 7.25" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M-30 0L-26 0" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M-28.98 -7.76L-27.05 -7.25" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M-25.98 -15L-24.25 -14" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M-21.21 -21.21L-18.38 -18.38" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M-15 -25.98L-14 -24.25" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M-7.76 -28.98L-7.25 -27.05" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M0 -30L0 -26" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M7.76 -28.98L7.25 -27.05" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M15 -25.98L14 -24.25" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M21.21 -21.21L18.38 -18.38" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M25.98 -15L24.25 -14" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<path d="M28.98 -7.76L27.05 -7.25" stroke="#eff9f7" stroke-width="1.4" fill="none"/>
+<g class="sweep" transform="rotate(-37)">
+<path d="M0 0 L14.06 -27.63 A31 31 0 0 1 17.01 -25.92Z" fill="#75e2df" opacity="0.03"/>
+<path d="M0 0 L17.01 -25.92 A31 31 0 0 1 19.75 -23.89Z" fill="#75e2df" opacity="0.09"/>
+<path d="M0 0 L19.75 -23.89 A31 31 0 0 1 22.26 -21.58Z" fill="#75e2df" opacity="0.14"/>
+<path d="M0 0 L22.26 -21.58 A31 31 0 0 1 24.49 -19.01Z" fill="#75e2df" opacity="0.2"/>
+<path d="M0 0 L24.49 -19.01 A31 31 0 0 1 26.43 -16.2Z" fill="#75e2df" opacity="0.26"/>
+<path d="M0 0 L26.43 -16.2 A31 31 0 0 1 28.05 -13.2Z" fill="#75e2df" opacity="0.32"/>
+<path d="M0 0 L28.05 -13.2 A31 31 0 0 1 29.33 -10.05Z" fill="#75e2df" opacity="0.37"/>
+<path d="M0 0 L29.33 -10.05 A31 31 0 0 1 30.25 -6.77Z" fill="#75e2df" opacity="0.43"/>
+<path d="M0 0 L30.25 -6.77 A31 31 0 0 1 30.81 -3.4Z" fill="#75e2df" opacity="0.49"/>
+<path d="M0 0 L30.81 -3.4 A31 31 0 0 1 31 0Z" fill="#75e2df" opacity="0.54"/>
+<path d="M0 0L31 0" stroke="#eff9f7" stroke-width="2.6" fill="none"/>
+</g>
+</g>
+<circle cx="27" cy="32" r="2.5" fill="#bde4e8"/>
+<circle cx="32" cy="17" r="1.8" fill="#55a7b6"/>
+<circle cx="40" cy="27" r="2.9" fill="#eff9f7"/>
+<circle cx="56" cy="19" r="7" fill="none" stroke="#e54038" stroke-width="2" class="echo" opacity=".45"/>
+<circle cx="56" cy="19" r="4.3" fill="#e54038" stroke="#eff9f7" stroke-width="1.35"/>
+<circle cx="54.84" cy="17.62" r="1.03" fill="#ffa496"/>
+</svg>

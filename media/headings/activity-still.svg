@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 60" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<linearGradient id="metal" x1="0" x2=".4" y1="0" y2="1"><stop offset="0" stop-color="#eff9f7"/><stop offset="0.5" stop-color="#bde4e8"/><stop offset="1" stop-color="#76adb9"/></linearGradient>
+<linearGradient id="blade" x1="0" x2=".4" y1="0" y2="1"><stop offset="0" stop-color="#83c3ca"/><stop offset="0.5" stop-color="#326679"/><stop offset="1" stop-color="#173846"/></linearGradient>
+</defs>
+<path d="M14 9V48" stroke="#7297a5" stroke-width="3" fill="none"/>
+<path d="M14 47V38C14 24 39 33 39 19V11H64" stroke="#366679" stroke-width="3.5" fill="none"/>
+<path d="M14 47V38C14 24 39 33 39 19V11H64" stroke="#bde4e8" stroke-width="2.5" fill="none" pathLength="100" stroke-dasharray="26 74" stroke-dashoffset="35"/>
+<circle cx="14" cy="10" r="5.4" fill="url(#metal)" stroke="#366679" stroke-width="1.8"/>
+<circle cx="14" cy="10" r="2" fill="#102e3e"/>
+<circle cx="14" cy="47" r="5.4" fill="url(#metal)" stroke="#366679" stroke-width="1.8"/>
+<circle cx="14" cy="47" r="2" fill="#102e3e"/>
+<circle cx="39" cy="11" r="5.4" fill="url(#metal)" stroke="#366679" stroke-width="1.8"/>
+<circle cx="39" cy="11" r="2" fill="#102e3e"/>
+<circle cx="64" cy="11" r="7.6" fill="none" stroke="#e54038" stroke-width="2" opacity=".5"/>
+<circle cx="64" cy="11" r="5.5" fill="#e54038" stroke="#eff9f7" stroke-width="1.35"/>
+<circle cx="62.52" cy="9.24" r="1.32" fill="#ffa496"/>
+<rect x="30" y="39" width="6" height="9" rx="2" fill="#7297a5"/>
+<rect x="42" y="33" width="6" height="15" rx="2" fill="#55a7b6"/>
+<rect x="54" y="27" width="6" height="21" rx="2" fill="url(#blade)"/>
+<rect x="66" y="34" width="6" height="14" rx="2" fill="#55a7b6"/>
+</svg>

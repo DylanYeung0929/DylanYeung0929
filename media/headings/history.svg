@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 60" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<linearGradient id="metal" x1="0" x2=".4" y1="0" y2="1"><stop offset="0" stop-color="#eff9f7"/><stop offset="0.5" stop-color="#bde4e8"/><stop offset="1" stop-color="#76adb9"/></linearGradient>
+<linearGradient id="glass" x1="0" x2=".4" y1="0" y2="1"><stop offset="0" stop-color="#326072"/><stop offset="0.5" stop-color="#112e41"/><stop offset="1" stop-color="#0b202e"/></linearGradient>
+</defs>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+.hand{transform-origin:39px 30px;animation:tick 9s linear infinite}
+@keyframes tick{to{transform:rotate(425deg)}from{transform:rotate(65deg)}}
+}
+</style>
+<circle cx="39" cy="30" r="22" fill="url(#metal)" stroke="#366679" stroke-width="2.3"/>
+<circle cx="39" cy="30" r="17.3" fill="url(#glass)" stroke="#366679" stroke-width="1.5"/>
+<path d="M55 30L52 30" stroke="#bde4e8" stroke-width="1.45" fill="none"/>
+<path d="M52.86 38L50.26 36.5" stroke="#bde4e8" stroke-width="1.45" fill="none"/>
+<path d="M47 43.86L45.5 41.26" stroke="#bde4e8" stroke-width="1.45" fill="none"/>
+<path d="M39 46L39 43" stroke="#bde4e8" stroke-width="1.45" fill="none"/>
+<path d="M31 43.86L32.5 41.26" stroke="#bde4e8" stroke-width="1.45" fill="none"/>
+<path d="M25.14 38L27.74 36.5" stroke="#bde4e8" stroke-width="1.45" fill="none"/>
+<path d="M23 30L26 30" stroke="#bde4e8" stroke-width="1.45" fill="none"/>
+<path d="M25.14 22L27.74 23.5" stroke="#bde4e8" stroke-width="1.45" fill="none"/>
+<path d="M31 16.14L32.5 18.74" stroke="#bde4e8" stroke-width="1.45" fill="none"/>
+<path d="M39 14L39 17" stroke="#bde4e8" stroke-width="1.45" fill="none"/>
+<path d="M47 16.14L45.5 18.74" stroke="#bde4e8" stroke-width="1.45" fill="none"/>
+<path d="M52.86 22L50.26 23.5" stroke="#bde4e8" stroke-width="1.45" fill="none"/>
+<path d="M39 20v10l8 4" stroke="#eff9f7" stroke-width="2.75" fill="none"/>
+<g class="hand" transform="rotate(65 39 30)">
+<path d="M39 30V16" stroke="#e54038" stroke-width="2.1" fill="none"/>
+<circle cx="39" cy="16" r="2.8" fill="#e54038"/>
+</g>
+<circle cx="39" cy="30" r="2.25" fill="#eff9f7"/>
+<path d="M17 7 16 16 7 14M16 16Q21 5 33 3" stroke="#7297a5" stroke-width="3.1" fill="none"/>
+</svg>

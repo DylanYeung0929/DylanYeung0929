@@ -15,11 +15,11 @@ Robotics Engineering · Beijing Institute of Technology
 </div>
 
 <details open>
-<summary><strong>English · Selected work</strong></summary>
+<summary><picture><source media="(prefers-reduced-motion: reduce)" srcset="./media/headings/aperture-still.svg" /><img align="middle" width="42" src="./media/headings/aperture.svg" alt="" /></picture><strong>English · Selected work</strong></summary>
 
 I study robotics at Beijing Institute of Technology. I work on localizing robots from LiDAR scans, learning actions from pixels, and running neural networks on embedded hardware.
 
-#### 01 · Cross-domain systems & deployment
+#### <picture><source media="(prefers-reduced-motion: reduce)" srcset="./radar-still.svg" /><img align="middle" width="8%" src="./radar.svg" alt="" /></picture>01 · Cross-domain systems & deployment
 
 <table>
   <tr>
@@ -48,7 +48,7 @@ I study robotics at Beijing Institute of Technology. I work on localizing robots
   </tr>
 </table>
 
-#### 02 · Focused tools & research archives
+#### <picture><source media="(prefers-reduced-motion: reduce)" srcset="./network-still.svg" /><img align="middle" width="8%" src="./network.svg" alt="" /></picture>02 · Focused tools & research archives
 
 <table>
   <tr>
@@ -77,7 +77,7 @@ I study robotics at Beijing Institute of Technology. I work on localizing robots
   </tr>
 </table>
 
-#### 03 · Applications & developer tools
+#### <picture><source media="(prefers-reduced-motion: reduce)" srcset="./terminal-still.svg" /><img align="middle" width="8%" src="./terminal.svg" alt="" /></picture>03 · Applications & developer tools
 
 <table>
   <tr>
@@ -109,11 +109,11 @@ I study robotics at Beijing Institute of Technology. I work on localizing robots
 </details>
 
 <details>
-<summary><strong>中文 · 关于我与精选项目</strong></summary>
+<summary><picture><source media="(prefers-reduced-motion: reduce)" srcset="./media/headings/aperture-still.svg" /><img align="middle" width="42" src="./media/headings/aperture.svg" alt="" /></picture><strong>中文 · 关于我与精选项目</strong></summary>
 
 我在北京理工大学读机器人工程。我关注机器人如何从点云中确定位置、从图像中学习动作，以及如何在算力有限的设备上运行神经网络。
 
-#### 01 · 跨领域系统与部署
+#### <picture><source media="(prefers-reduced-motion: reduce)" srcset="./radar-still.svg" /><img align="middle" width="8%" src="./radar.svg" alt="" /></picture>01 · 跨领域系统与部署
 
 <table>
   <tr>
@@ -142,7 +142,7 @@ I study robotics at Beijing Institute of Technology. I work on localizing robots
   </tr>
 </table>
 
-#### 02 · 专题工具与研究归档
+#### <picture><source media="(prefers-reduced-motion: reduce)" srcset="./network-still.svg" /><img align="middle" width="8%" src="./network.svg" alt="" /></picture>02 · 专题工具与研究归档
 
 <table>
   <tr>
@@ -171,7 +171,7 @@ I study robotics at Beijing Institute of Technology. I work on localizing robots
   </tr>
 </table>
 
-#### 03 · 应用系统与开发工具
+#### <picture><source media="(prefers-reduced-motion: reduce)" srcset="./terminal-still.svg" /><img align="middle" width="8%" src="./terminal.svg" alt="" /></picture>03 · 应用系统与开发工具
 
 <table>
   <tr>
@@ -205,7 +205,7 @@ I study robotics at Beijing Institute of Technology. I work on localizing robots
 [数学建模 / Modeling](#mathematical-modeling) · [浅色主页 / Light portfolio](https://github.com/DylanYeung0929/haocheng-homepage) · [DSH 插件目录 / Community fork](https://github.com/DylanYeung0929/awesome-dsh-plugin)
 
 <details>
-<summary><strong>研究导航 / Research Map</strong></summary>
+<summary><picture><source media="(prefers-reduced-motion: reduce)" srcset="./media/headings/chart-still.svg" /><img align="middle" width="42" src="./media/headings/chart.svg" alt="" /></picture><strong>研究导航 / Research Map</strong></summary>
 
 | 方向 / Focus | 项目入口 / Explore |
 | --- | --- |
@@ -222,7 +222,7 @@ I study robotics at Beijing Institute of Technology. I work on localizing robots
 
 </details>
 
-### Mathematical Modeling
+### <picture><source media="(prefers-reduced-motion: reduce)" srcset="./media/headings/model-still.svg" /><img align="middle" width="54" src="./media/headings/model.svg" alt="" /></picture>Mathematical Modeling
 
 数学建模项目 / Modeling projects — papers, code & analysis
 
@@ -234,9 +234,9 @@ I study robotics at Beijing Institute of Technology. I work on localizing robots
 | [钢缆溜索设计 / Zipline Safety Design](https://github.com/DylanYeung0929/zipline-safety-design) | 弹性悬链线、多目标优化与蒙特卡洛分析 / Elastic catenary, multi-objective optimization & Monte Carlo analysis |
 
 <details>
-<summary><strong>技术栈 / Toolbox</strong></summary>
+<summary><picture><source media="(prefers-reduced-motion: reduce)" srcset="./media/headings/stack-still.svg" /><img align="middle" width="42" src="./media/headings/stack.svg" alt="" /></picture><strong>技术栈 / Toolbox</strong></summary>
 
-#### 编程语言 / Languages
+#### <picture><source media="(prefers-reduced-motion: reduce)" srcset="./media/headings/code-still.svg" /><img align="middle" width="45" src="./media/headings/code.svg" alt="" /></picture>编程语言 / Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
@@ -244,7 +244,7 @@ I study robotics at Beijing Institute of Technology. I work on localizing robots
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 
-#### 机器人与嵌入式 / Robotics & Embedded Systems
+#### <picture><source media="(prefers-reduced-motion: reduce)" srcset="./media/headings/arm-still.svg" /><img align="middle" width="45" src="./media/headings/arm.svg" alt="" /></picture>机器人与嵌入式 / Robotics & Embedded Systems
 
 ![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
 ![PCL](https://img.shields.io/badge/PCL-0F766E?style=flat-square)
@@ -254,7 +254,7 @@ I study robotics at Beijing Institute of Technology. I work on localizing robots
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
 ![BLE](https://img.shields.io/badge/BLE-0082FC?style=flat-square&logo=bluetooth&logoColor=white)
 
-#### 神经网络与数据分析 / Neural Networks & Data Analysis
+#### <picture><source media="(prefers-reduced-motion: reduce)" srcset="./media/headings/data-still.svg" /><img align="middle" width="45" src="./media/headings/data.svg" alt="" /></picture>神经网络与数据分析 / Neural Networks & Data Analysis
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![VQNet](https://img.shields.io/badge/VQNet-7C3AED?style=flat-square)
@@ -263,7 +263,7 @@ I study robotics at Beijing Institute of Technology. I work on localizing robots
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 
-#### 前端 / Frontend
+#### <picture><source media="(prefers-reduced-motion: reduce)" srcset="./media/headings/frontend-still.svg" /><img align="middle" width="45" src="./media/headings/frontend.svg" alt="" /></picture>前端 / Frontend
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
@@ -272,7 +272,7 @@ I study robotics at Beijing Institute of Technology. I work on localizing robots
 ![Motion](https://img.shields.io/badge/Motion-FFF312?style=flat-square)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 
-#### 部署与工程工具 / Deployment & Engineering Tools
+#### <picture><source media="(prefers-reduced-motion: reduce)" srcset="./media/headings/deploy-still.svg" /><img align="middle" width="45" src="./media/headings/deploy.svg" alt="" /></picture>部署与工程工具 / Deployment & Engineering Tools
 
 ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white)
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
@@ -285,7 +285,7 @@ I study robotics at Beijing Institute of Technology. I work on localizing robots
 
 </details>
 
-### 开发动态 / GitHub Activity
+### <picture><source media="(prefers-reduced-motion: reduce)" srcset="./media/headings/activity-still.svg" /><img align="middle" width="54" src="./media/headings/activity.svg" alt="" /></picture>开发动态 / GitHub Activity
 
 **2026-12-27** · 新增 [视觉强化学习](https://github.com/DylanYeung0929/mario-rl-course) 和 [Mini GPT](https://github.com/DylanYeung0929/mini-gpt-from-scratch) 项目入口。<br>
 Added visual reinforcement learning and Mini GPT to the featured projects.
@@ -294,7 +294,7 @@ Added visual reinforcement learning and Mini GPT to the featured projects.
 Clarified licensing for original README text in both projects and preserved third-party licenses.
 
 <details>
-<summary>往期动态 / Earlier updates · 2026-11-03</summary>
+<summary><picture><source media="(prefers-reduced-motion: reduce)" srcset="./media/headings/history-still.svg" /><img align="middle" width="36" src="./media/headings/history.svg" alt="" /></picture>往期动态 / Earlier updates · 2026-11-03</summary>
 
 | 项目 / Project | 更新 / Update |
 | --- | --- |
@@ -332,7 +332,7 @@ Clarified licensing for original README text in both projects and preserved thir
 </div>
 
 <details>
-<summary>横幅动画与素材署名 / Banner animation & credits</summary>
+<summary><picture><source media="(prefers-reduced-motion: reduce)" srcset="./media/headings/credits-still.svg" /><img align="middle" width="42" src="./media/headings/credits.svg" alt="" /></picture>横幅动画与素材署名 / Banner animation & credits</summary>
 
 横幅取材于我的[作品集](https://haocheng-homepage-v2.pages.dev/)和短片《句点之后》。开场的四足机器人参考了北京理工大学四足机器人战队的整机渲染图，「沙排之王」排球车参考了北理工追梦战队的实车照片。我在两支队伍里都做视觉感知。横幅中两台机器人的结构经过简化，迈步、击球和机械臂抓球都是为动画设计的动作。
 
@@ -352,7 +352,7 @@ This loop draws on my [portfolio](https://haocheng-homepage-v2.pages.dev/) and s
 
 </details>
 
-## 许可证 / License
+## <picture><source media="(prefers-reduced-motion: reduce)" srcset="./media/headings/license-still.svg" /><img align="middle" width="54" src="./media/headings/license.svg" alt="" /></picture>许可证 / License
 
 本仓库中由 DylanYeung0929 有权重新授权的原创内容采用 [MITNC-1.1](LICENSE)。第三方的代码、依赖、数据集、赛题、游戏内容、图片、字体及其他素材，以及合作成果，仍适用各自的原有许可与权利声明。MITNC-1.1 是源代码可用许可证，不是 OSI 认可的开源许可证。
 
