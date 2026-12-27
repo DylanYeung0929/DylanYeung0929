@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./profile-static.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/DylanYeung0929/DylanYeung0929/02fd37c0b32a7aa69d284523ca65b76e58738ea8/profile.svg" alt="Haocheng Yang · Robotics Engineering · Perception, Learning, Control" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/DylanYeung0929/DylanYeung0929/37e3b8e7dd19cc83566ce45a3222c2bcb46a00eb/profile-static.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/DylanYeung0929/DylanYeung0929/37e3b8e7dd19cc83566ce45a3222c2bcb46a00eb/profile.svg" alt="Haocheng Yang · Robotics Engineering" />
 </picture>
 
 **杨昊诚 · 北京理工大学机器人工程**<br>
@@ -19,7 +19,7 @@ Robotics Engineering · Beijing Institute of Technology
 
 I study robotics at Beijing Institute of Technology. I work on localizing robots from LiDAR scans, learning actions from pixels, and running neural networks on embedded hardware.
 
-#### <picture><source media="(prefers-reduced-motion: reduce)" srcset="./radar-still.svg" /><img align="middle" width="34" src="./radar.svg" alt="" /></picture> 01 · Cross-domain systems & deployment
+#### 01 · Cross-domain systems & deployment
 
 <table>
   <tr>
@@ -48,7 +48,7 @@ I study robotics at Beijing Institute of Technology. I work on localizing robots
   </tr>
 </table>
 
-#### <picture><source media="(prefers-reduced-motion: reduce)" srcset="./network-still.svg" /><img align="middle" width="34" src="./network.svg" alt="" /></picture> 02 · Focused tools & research archives
+#### 02 · Focused tools & research archives
 
 <table>
   <tr>
@@ -77,7 +77,7 @@ I study robotics at Beijing Institute of Technology. I work on localizing robots
   </tr>
 </table>
 
-#### <picture><source media="(prefers-reduced-motion: reduce)" srcset="./terminal-still.svg" /><img align="middle" width="34" src="./terminal.svg" alt="" /></picture> 03 · Applications & developer tools
+#### 03 · Applications & developer tools
 
 <table>
   <tr>
@@ -113,7 +113,7 @@ I study robotics at Beijing Institute of Technology. I work on localizing robots
 
 我在北京理工大学读机器人工程。我关注机器人如何从点云中确定位置、从图像中学习动作，以及如何在算力有限的设备上运行神经网络。
 
-#### <picture><source media="(prefers-reduced-motion: reduce)" srcset="./radar-still.svg" /><img align="middle" width="34" src="./radar.svg" alt="" /></picture> 01 · 跨领域系统与部署
+#### 01 · 跨领域系统与部署
 
 <table>
   <tr>
@@ -142,7 +142,7 @@ I study robotics at Beijing Institute of Technology. I work on localizing robots
   </tr>
 </table>
 
-#### <picture><source media="(prefers-reduced-motion: reduce)" srcset="./network-still.svg" /><img align="middle" width="34" src="./network.svg" alt="" /></picture> 02 · 专题工具与研究归档
+#### 02 · 专题工具与研究归档
 
 <table>
   <tr>
@@ -171,7 +171,7 @@ I study robotics at Beijing Institute of Technology. I work on localizing robots
   </tr>
 </table>
 
-#### <picture><source media="(prefers-reduced-motion: reduce)" srcset="./terminal-still.svg" /><img align="middle" width="34" src="./terminal.svg" alt="" /></picture> 03 · 应用系统与开发工具
+#### 03 · 应用系统与开发工具
 
 <table>
   <tr>
@@ -326,8 +326,6 @@ Clarified licensing for original README text in both projects and preserved thir
 <a href="https://github.com/DylanYeung0929?tab=overview">
   <img width="100%" src="https://ghchart.rshah.org/0f766e/DylanYeung0929?v=20261028" alt="DylanYeung0929's GitHub contribution calendar" />
 </a>
-
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./trajectory-still.svg" /><img align="middle" width="100%" src="./trajectory.svg" alt="" /></picture>
 
 *保持好奇，持续创造。 / Stay curious, keep creating.*
 
