@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./media/mask.webp" />
-  <img width="100%" src="https://raw.githubusercontent.com/DylanYeung0929/DylanYeung0929/22d3c2eb24702a961f9bc46b518d8d24e9672b56/media/particles.webp" alt="Haocheng Yang · Robotics Engineering — a walking quadruped, a volleyball robot and eight more particle scenes" />
+  <img width="100%" src="https://raw.githubusercontent.com/DylanYeung0929/DylanYeung0929/7bdac29e31e5c8c7ebf5d490264027bfa7370a4e/media/particles.webp" alt="Haocheng Yang · Robotics Engineering — 15 particle scenes, from a quadruped scanning the field to star trails and a smart glass" />
 </picture>
 
 **杨昊诚 · 北京理工大学机器人工程**<br>
@@ -338,6 +338,11 @@ Clarified licensing for original README text in both projects and preserved thir
 
 This loop draws on my [portfolio](https://haocheng-homepage-v2.pages.dev/) and short film 《句点之后》. I worked on visual perception for two RoboCon teams at BIT. The opening scenes use simplified models based on the quadruped team’s renders and Team DreamChaser’s photos of its volleyball robot. The walking, volleyball return and grasping motions were choreographed for the animation.
 
+- **四足场地定位 / Field localization** · 赛场按公开示意图搭建，激光雷达扫场和定位轨迹是动画演示。The LiDAR sweep and tracking path are animated on a model of the published course layout.
+- **ROBOCON 2027 队徽 / Team crest** · 我把自己设计的队徽拆成 14 个图层，让它们在旋转中拼回原形。The 14 layers of my crest design come together as it turns.
+- **微醺印记 / Tipsy Imprint** · 酒杯参考产品页的切纹玻璃杯，杯底光环随晃动亮起。The cut-glass tumbler follows the product artwork, with an animated light around its sensing base.
+- **量子卷积 / Quantum convolution** · 数字 7 和量子门演示处理流程，右侧十簇粒子参考项目中的 t-SNE 特征分布图。A handwritten seven illustrates the input to the quantum circuit. The ten clusters on the right follow the t-SNE plot from my QECNN project.
+- **《循光》 / Written in Light** · 北理工记者团影集末页的银河与双子座流星雨，化成旋转的星轨。The Milky Way and Geminids on the closing page of the BIT press corps’ album inspired the rotating star trails.
 - **宝瓶育儿鱼缸 / AquariusTech** · 我在实习期间参与了这款智能鱼缸的水质传感设计。小鱼和气泡是为横幅添加的动画。I worked on water sensing for the team’s smart aquarium. The fish and bubbles were added for the animation.
 - **EtherCAT** · 根据我设计的从站控制板三维视图绘制。The PCB scene uses a design view of my EtherCAT slave controller.
 - **摄影与标志 / Photography & lettering** · 光圈来自我早期的摄影水印，随后重组成 DY 标志。The aperture from my early photography watermark turns into my DY monogram.
