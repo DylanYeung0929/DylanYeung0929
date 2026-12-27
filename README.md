@@ -1,45 +1,34 @@
 <div align="center">
 
-### HAOCHENG YANG · 杨昊诚
+<img width="100%" src="./profile.svg" alt="Haocheng Yang · Robotics Engineering · Perception, Learning, Control" />
 
-# Building intelligence that can see, sense & act.
+**杨昊诚 · 北京理工大学机器人工程**<br>
+Robotics Engineering · Beijing Institute of Technology
 
-北京理工大学 · 机器人工程 / Robotics Engineering @ BIT<br>
-机器人感知·三维重建·强化学习<br>
-嵌入式·神经网络·边缘 AI<br>
-Robot Perception · 3D Reconstruction · Reinforcement Learning<br>
-Embedded Systems · Neural Networks · Edge AI
+机器人感知 · 三维重建 · 强化学习 · 嵌入式 · 神经网络 · 边缘 AI
 
-<a href="https://haocheng-homepage-v2.pages.dev/">个人网站 / Portfolio</a> · <a href="https://github.com/DylanYeung0929?tab=repositories">全部项目 / All projects</a>
+[个人网站 ↗](https://haocheng-homepage-v2.pages.dev/)　·　[Repositories ↗](https://github.com/DylanYeung0929?tab=repositories)　·　[Email ↗](mailto:dylanyeung0929@gmail.com)
 
 </div>
 
----
-
 <details open>
-<summary><strong>English · Read in English</strong></summary>
+<summary><strong>English · Selected work</strong></summary>
 
-### A little about me
-
-I'm a third-year Robotics Engineering student at Beijing Institute of Technology. I work across robot perception, embedded systems, reinforcement learning and neural networks, with projects spanning edge AI, 3D reconstruction and interactive software.
-
-### Selected work
-
-Grouped by engineering scope, including system integration, hardware and runtime dependencies. The order reflects presentation priorities; research difficulty and individual contribution are not inferred from repository size.
+I study robotics at Beijing Institute of Technology. I work on localizing robots from LiDAR scans, learning actions from pixels, and running neural networks on embedded hardware.
 
 #### 01 · Cross-domain systems & deployment
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/DylanYeung0929/tipsy-imprint-merchant">Tipsy Imprint Platform ↗</a></h3>
-      <p>ESP32-C6 firmware, BLE bridging, cloud telemetry and a React merchant dashboard.</p>
-      <sub>ESP32 · BLE · REACT · D1</sub>
-    </td>
-    <td width="50%" valign="top">
       <h3><a href="https://github.com/DylanYeung0929/quadruped-field-localization">Quadruped Field Localization ↗</a></h3>
       <p>ROS 2 sensor drivers, FAST-LIO2 mapping and NDT localization against a known map.</p>
       <sub>ROS 2 · LIDAR · LOCALIZATION</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/DylanYeung0929/PGSR-reconstruction">PGSR Reconstruction ↗</a></h3>
+      <p>Reproduction scripts and experiments built around the upstream PGSR reconstruction project.</p>
+      <sub>3D VISION · REPRODUCTION</sub>
     </td>
   </tr>
   <tr>
@@ -49,9 +38,9 @@ Grouped by engineering scope, including system integration, hardware and runtime
       <sub>EDGE AI · COMPUTER VISION</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/DylanYeung0929/PGSR-reconstruction">PGSR Reconstruction ↗</a></h3>
-      <p>Reproduction scripts and experiments built around the upstream PGSR reconstruction project.</p>
-      <sub>3D VISION · REPRODUCTION</sub>
+      <h3><a href="https://github.com/DylanYeung0929/tipsy-imprint-merchant">Tipsy Imprint Platform ↗</a></h3>
+      <p>ESP32-C6 firmware, BLE bridging, cloud telemetry and a React merchant dashboard.</p>
+      <sub>ESP32 · BLE · REACT · D1</sub>
     </td>
   </tr>
 </table>
@@ -61,23 +50,27 @@ Grouped by engineering scope, including system integration, hardware and runtime
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/DylanYeung0929/quantum-research">Quantum Research ↗</a></h3>
-      <p>Classical neural-network baselines and hybrid quantum–classical research records for classification and regression.</p>
-      <sub>NEURAL NETWORKS · RESEARCH ARCHIVE</sub>
+      <h3><a href="https://github.com/DylanYeung0929/mario-rl-course">Visual Reinforcement Learning ↗</a></h3>
+      <p>Train a CNN agent from pixels and compare DQN with Double DQN in the same training loop.</p>
+      <sub>CNN · DQN · DOUBLE DQN</sub>
     </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/DylanYeung0929/mini-gpt-from-scratch">Mini GPT from Scratch ↗</a></h3>
+      <p>A 117M-parameter language model with 12 Transformer layers and a custom Chinese–English BPE tokenizer.</p>
+      <sub>PYTORCH · TRANSFORMER · BPE</sub>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/DylanYeung0929/linglong-robot-toolkit">Linglong Robot Toolkit ↗</a></h3>
       <p>Position-only trajectory planning, feedback checks and synthetic demos; no hardware transport is included.</p>
       <sub>PYTHON · OFFLINE · FEEDBACK</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/DylanYeung0929/awesome-dsh-plugin">Awesome DSH Plugin ↗</a></h3>
-      <p>A fork of the community's curated DeepSeek Harness plugin list.</p>
-      <sub>CURATED LIST · FORK</sub>
+      <h3><a href="https://github.com/DylanYeung0929/quantum-research">Quantum Research ↗</a></h3>
+      <p>Classical neural-network baselines and hybrid quantum–classical research records for classification and regression.</p>
+      <sub>NEURAL NETWORKS · RESEARCH ARCHIVE</sub>
     </td>
-    <td width="50%"></td>
   </tr>
 </table>
 
@@ -110,34 +103,26 @@ Grouped by engineering scope, including system integration, hardware and runtime
   </tr>
 </table>
 
-More: [mathematical modeling](#mathematical-modeling) · [light portfolio edition](https://github.com/DylanYeung0929/haocheng-homepage) · [all repositories](https://github.com/DylanYeung0929?tab=repositories)
-
 </details>
 
 <details>
-<summary><strong>中文 · 阅读中文版</strong></summary>
+<summary><strong>中文 · 关于我与精选项目</strong></summary>
 
-### 关于我
-
-我是北京理工大学机器人工程专业大三学生，关注机器人感知、嵌入式系统、强化学习和神经网络，项目涵盖边缘 AI、三维重建与交互软件。
-
-### 精选项目
-
-按工程范围分组，参考系统集成、硬件及运行依赖；展示顺序兼顾内容侧重，研究难度和个人贡献不能仅凭仓库规模判断。
+我在北京理工大学读机器人工程。我关注机器人如何从点云中确定位置、从图像中学习动作，以及如何在算力有限的设备上运行神经网络。
 
 #### 01 · 跨领域系统与部署
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/DylanYeung0929/tipsy-imprint-merchant">微醺印记数据平台 ↗</a></h3>
-      <p>ESP32-C6 固件、BLE 桥接、云端遥测与 React 商家数据后台。</p>
-      <sub>ESP32 · BLE · REACT · D1</sub>
-    </td>
-    <td width="50%" valign="top">
       <h3><a href="https://github.com/DylanYeung0929/quadruped-field-localization">四足机器人场地定位 ↗</a></h3>
       <p>ROS 2 传感器驱动、FAST-LIO2 建图与基于已知地图的 NDT 定位。</p>
       <sub>ROS 2 · LIDAR · LOCALIZATION</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/DylanYeung0929/PGSR-reconstruction">PGSR 三维重建 ↗</a></h3>
+      <p>基于上游 PGSR 项目的三维重建实验与复现脚本。</p>
+      <sub>3D VISION · REPRODUCTION</sub>
     </td>
   </tr>
   <tr>
@@ -147,9 +132,9 @@ More: [mathematical modeling](#mathematical-modeling) · [light portfolio editio
       <sub>EDGE AI · COMPUTER VISION</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/DylanYeung0929/PGSR-reconstruction">PGSR 三维重建 ↗</a></h3>
-      <p>基于上游 PGSR 项目的三维重建实验与复现脚本。</p>
-      <sub>3D VISION · REPRODUCTION</sub>
+      <h3><a href="https://github.com/DylanYeung0929/tipsy-imprint-merchant">微醺印记数据平台 ↗</a></h3>
+      <p>ESP32-C6 固件、BLE 桥接、云端遥测与 React 商家数据后台。</p>
+      <sub>ESP32 · BLE · REACT · D1</sub>
     </td>
   </tr>
 </table>
@@ -159,23 +144,27 @@ More: [mathematical modeling](#mathematical-modeling) · [light portfolio editio
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/DylanYeung0929/quantum-research">量子机器学习研究 ↗</a></h3>
-      <p>空气质量分类与保险费用回归的经典神经网络基线、混合模型报告及实验记录。</p>
-      <sub>NEURAL NETWORKS · RESEARCH ARCHIVE</sub>
+      <h3><a href="https://github.com/DylanYeung0929/mario-rl-course">视觉强化学习 ↗</a></h3>
+      <p>从像素输入学习关卡动作，在同一训练流程中切换 DQN 与 Double DQN。</p>
+      <sub>CNN · DQN · DOUBLE DQN</sub>
     </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/DylanYeung0929/mini-gpt-from-scratch">从零构建 Mini GPT ↗</a></h3>
+      <p>手写 12 层 Transformer，训练中英双语 BPE 分词器，构建 1.17 亿参数语言模型。</p>
+      <sub>PYTORCH · TRANSFORMER · BPE</sub>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/DylanYeung0929/linglong-robot-toolkit">灵龙机器人离线工具 ↗</a></h3>
       <p>位置轨迹规划、反馈检查与合成数据演示；公开版不含实机通信。</p>
       <sub>PYTHON · OFFLINE · FEEDBACK</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/DylanYeung0929/awesome-dsh-plugin">DSH 插件精选列表 ↗</a></h3>
-      <p>社区 DeepSeek Harness 插件精选列表的 fork。</p>
-      <sub>CURATED LIST · FORK</sub>
+      <h3><a href="https://github.com/DylanYeung0929/quantum-research">量子机器学习研究 ↗</a></h3>
+      <p>空气质量分类与保险费用回归的经典神经网络基线、混合模型报告及实验记录。</p>
+      <sub>NEURAL NETWORKS · RESEARCH ARCHIVE</sub>
     </td>
-    <td width="50%"></td>
   </tr>
 </table>
 
@@ -208,10 +197,12 @@ More: [mathematical modeling](#mathematical-modeling) · [light portfolio editio
   </tr>
 </table>
 
-更多内容：[数学建模](#mathematical-modeling) · [浅色版个人网站](https://github.com/DylanYeung0929/haocheng-homepage) · [全部仓库](https://github.com/DylanYeung0929?tab=repositories)
-
 </details>
-### 研究导航 / Research Map
+
+[数学建模 / Modeling](#mathematical-modeling) · [浅色主页 / Light portfolio](https://github.com/DylanYeung0929/haocheng-homepage) · [DSH 插件目录 / Community fork](https://github.com/DylanYeung0929/awesome-dsh-plugin)
+
+<details>
+<summary><strong>研究导航 / Research Map</strong></summary>
 
 | 方向 / Focus | 项目入口 / Explore |
 | --- | --- |
@@ -219,10 +210,14 @@ More: [mathematical modeling](#mathematical-modeling) · [light portfolio editio
 | 机器人离线工具 / Offline robotics tools | [Linglong Robot Toolkit · Trajectory planning & feedback checks](https://github.com/DylanYeung0929/linglong-robot-toolkit) |
 | 三维重建 / 3D reconstruction | [PGSR · Reconstruction experiments](https://github.com/DylanYeung0929/PGSR-reconstruction) |
 | 神经网络与边缘 AI / Neural networks & edge AI | [SwinIR on AirBox · Super-resolution deployment](https://github.com/DylanYeung0929/SwinIR-AirBox-SuperResolution) |
+| 视觉强化学习 / Visual RL | [CNN · DQN & Double DQN](https://github.com/DylanYeung0929/mario-rl-course) |
+| 语言模型 / Language modeling | [Mini GPT · Chinese & English](https://github.com/DylanYeung0929/mini-gpt-from-scratch) |
 | 量子—经典混合学习 / Hybrid quantum–classical learning | [Quantum Research · Classification & regression](https://github.com/DylanYeung0929/quantum-research) |
 | 传感器与云端应用 / Sensor-to-cloud applications | [Tipsy Imprint · Firmware, BLE bridge & merchant dashboard](https://github.com/DylanYeung0929/tipsy-imprint-merchant) |
 | 开发者工具 / Developer tools | [DSH Session Bridge · CLI & plugin](https://github.com/DylanYeung0929/dsh-session-bridge) |
 | 桌面应用 / Desktop applications | [Codex Pet · macOS floating companion framework](https://github.com/DylanYeung0929/codex-pet-framework) |
+
+</details>
 
 ### Mathematical Modeling
 
@@ -235,7 +230,8 @@ More: [mathematical modeling](#mathematical-modeling) · [light portfolio editio
 | [电火花工艺优化 / EDM Process Optimization](https://github.com/DylanYeung0929/edm-process-optimization) | 特征关系、分类器链与双模型预测 / Feature analysis, classifier chains & dual-model prediction |
 | [钢缆溜索设计 / Zipline Safety Design](https://github.com/DylanYeung0929/zipline-safety-design) | 弹性悬链线、多目标优化与蒙特卡洛分析 / Elastic catenary, multi-objective optimization & Monte Carlo analysis |
 
-### 技术栈 / Toolbox
+<details>
+<summary><strong>技术栈 / Toolbox</strong></summary>
 
 #### 编程语言 / Languages
 
@@ -284,20 +280,26 @@ More: [mathematical modeling](#mathematical-modeling) · [light portfolio editio
 ![Git LFS](https://img.shields.io/badge/Git_LFS-F05032?style=flat-square&logo=git&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-47A141?style=flat-square&logo=latex&logoColor=white)
 
-### 联系我 / Connect
-
-[个人网站 / Portfolio ↗](https://haocheng-homepage-v2.pages.dev/) · [邮箱 / Email ↗](mailto:dylanyeung0929@gmail.com) · [全部仓库 / Repositories ↗](https://github.com/DylanYeung0929?tab=repositories)
+</details>
 
 ### 开发动态 / GitHub Activity
 
-近期更新 / Recent updates · 2026-11-03
+**2026-12-27** · 新增 [视觉强化学习](https://github.com/DylanYeung0929/mario-rl-course) 和 [Mini GPT](https://github.com/DylanYeung0929/mini-gpt-from-scratch) 项目入口。<br>
+Added visual reinforcement learning and Mini GPT to the featured projects.
+
+**2026-12-25** · [四足定位](https://github.com/DylanYeung0929/quadruped-field-localization/commit/2f3c2b1) 与 [SwinIR](https://github.com/DylanYeung0929/SwinIR-AirBox-SuperResolution/commit/1603ef5) 明确了 README 原创文字的授权范围，保留第三方许可。<br>
+Clarified licensing for original README text in both projects and preserved third-party licenses.
+
+<details>
+<summary>往期动态 / Earlier updates · 2026-11-03</summary>
 
 | 项目 / Project | 更新 / Update |
 | --- | --- |
 | [Codex Pet for Claude Code](https://github.com/DylanYeung0929/codex-pet-framework) | 公开 macOS 桌宠框架与多会话状态动画 / Published a macOS pet framework with multi-session state animations |
 | [Linglong Robot Toolkit](https://github.com/DylanYeung0929/linglong-robot-toolkit) | 发布独立的离线轨迹规划、反馈检查与合成数据演示 / Published offline planning, feedback checks and synthetic demos |
 | [DSH Session Bridge](https://github.com/DylanYeung0929/dsh-session-bridge) | 整理跨会话工具的 GitHub Actions 配置 / Organized the session tool's GitHub Actions configuration |
-| [公开仓库授权 / Public repository licensing](https://github.com/DylanYeung0929/portfolio-framework/commit/b36bd5a) | 为 10 个仓库补充 MIT 许可证与原创内容适用范围说明 / Added MIT licenses and original-content scope notices to 10 repositories |
+
+</details>
 
 [主页提交记录 / Profile commits](https://github.com/DylanYeung0929/DylanYeung0929/commits/main/) · [公开仓库 / Public repositories](https://github.com/DylanYeung0929?tab=repositories)
 
