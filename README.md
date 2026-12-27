@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./media/mask.webp" />
-  <img width="100%" src="https://raw.githubusercontent.com/DylanYeung0929/DylanYeung0929/41d9666c4b8f2e36b02d20ea4485d7eb9db78f9e/media/particles.webp" alt="Haocheng Yang · Robotics Engineering — 15 particle scenes, from a quadruped scanning the field to star trails and a smart glass" />
+  <img width="100%" src="https://raw.githubusercontent.com/DylanYeung0929/DylanYeung0929/8a366a909a4025810425e5a0719fa88fe738ebb8/media/particles.webp" alt="Haocheng Yang · Robotics Engineering — 15 particle scenes, from a quadruped scanning the field to star trails and a smart glass" />
 </picture>
 
 **杨昊诚 · 北京理工大学机器人工程**<br>
