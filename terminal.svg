@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+<style>@media (prefers-reduced-motion:no-preference){.cursor{animation:blink 2s ease-in-out infinite}@keyframes blink{50%{opacity:.18}}}</style>
+<g fill="none" stroke="#259eaa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="3" y="7" width="42" height="34" rx="6"/><path d="M3 16H45M10 11.5H12M17 11.5H19M12 23L18 28L12 33"/>
+<path class="cursor" d="M24 33H34" stroke="#ef9648" stroke-width="3"/>
+</g></svg>

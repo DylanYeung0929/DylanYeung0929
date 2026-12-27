@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 48">
+
+<g fill="none" stroke="#259eaa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 24H195C255 24 260 6 320 6S385 42 450 42S515 6 580 6S645 24 705 24H888" stroke-dasharray="2 6" opacity=".6"/>
+<path class="trace" d="M12 24H195C255 24 260 6 320 6S385 42 450 42S515 6 580 6S645 24 705 24H888" stroke="#ef9648" stroke-width="4" pathLength="1000" stroke-dasharray="15 985"/>
+<circle cx="12" cy="24" r="5"/><circle cx="888" cy="24" r="5"/>
+<path d="M320 2l4 4-4 4-4-4zM450 38l4 4-4 4-4-4zM580 2l4 4-4 4-4-4z" fill="#259eaa"/>
+</g></svg>
